@@ -1,0 +1,153 @@
+/* ΜΟΝΟ ΓΙΑ ΤΙΣ ΣΕΛΙΔΕΣ ΤΟΥ Β' ΜΕΡΟΥΣ. */
+
+/* ΕΙΣΑΓΩΓΗ ΤΗΣ ΓΡΑΜΜΑΤΟΣΕΙΡΑΣ ROBOTO MONO ΑΠΟ ΤΟ GOOGLE FONTS (ΥΠΟΣΤΗΡΙΖΕΙ ΚΑΙ ΕΛΛΗΝΙΚΑ) */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600;700&display=swap');
+
+body.dashboard .content {
+  max-width: 1100px;
+}
+
+/* ΕΜΦΑΝΙΣΙΑΚΑ ΣΤΟΙΧΕΙΑ ΓΙΑ ΤΟΥΣ ΠΙΝΑΚΕΣ (RESPONSIVE MAINLY FOR MOBILES) */
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+table.data {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+table.data th,
+table.data td {
+  text-align: left;
+  padding: .6rem .75rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+table.data th {
+  font-size: .82rem;
+  letter-spacing: .02em;
+  color: var(--ink);
+  background: #eef2f7;
+  white-space: nowrap;
+}
+
+table.data tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ΣΤΟΙΧΕΙΑ ΓΙΑ ΤΑ ΣΗΜΑΤΑ ΠΟΥ ΕΜΦΑΝΙΖΟΝΤΑΙ ΚΑΤΑ ΤΗΝ ΑΛΛΗΛΕΠΙΔΡΑΣΗ ΤΟΥ ΧΡΗΣΤΗ */
+
+.badge {
+  display: inline-block;
+  padding: .12rem .55rem;
+  border-radius: 999px;
+  font-size: .78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-ok { background: #e9f6ee; color: var(--ok); }
+.badge-no { background: #fdeceb; color: var(--error); }
+.badge-wait { background: #fff6e5; color: #8a5a10; }
+.badge-mute { background: #eef1f6; color: var(--muted); }
+
+/* ΧΡΗΣΗ ΤΟΥ TOOLBAR ME RESPONSIVE ΣΤΟΙΧΕΙΑ ΚΑΙ ACTIONS */
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  align-items: flex-end;
+  margin: 0 0 1rem;
+}
+
+.toolbar .field {
+  margin: 0;
+  flex: 1 1 180px;
+}
+
+/* ACTIONS ΠΟΥ ΓΙΝΟΝΤΑΙ ΑΠΟ ΑΛΛΗΛΕΠΙΔΡΑΣΗ ΤΟΥ ΧΡΗΣΤΗ */
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+}
+
+.row-actions form {
+  margin: 0;
+}
+
+/* ΚΟΥΜΠΙ ΚΙΝΔΥΝΟΥ (ΣΦΑΛΜΑ) */
+.btn-danger {
+  background: transparent;
+  color: var(--error);
+  border-color: var(--error);
+}
+
+.btn-danger:hover {
+  background: var(--error);
+  color: #fff;
+}
+
+/* CUSTOM ΣΤΟΙΧΕΙΑ ΓΙΑ ΠΙΝΑΚΑ ΞΕΧΩΡΙΣΤΟΥ ΑΠΟ ΤΩΝ ΥΠΟΒΟΛΩΝ (ΚΑΝΟΝΩΝ)*/ 
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem 1.15rem;
+  margin: 0 0 1.25rem;
+}
+
+.panel h2 {
+  font-size: 1.2rem;
+}
+
+.stack {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.rules {
+  margin: .2rem 0 1rem;
+  padding-left: 1.15rem;
+  color: var(--ink-soft);
+}
+
+.rules li {
+  margin: .2rem 0;
+}
+
+/* ΧΡΗΣΗ @media ΓΙΑ RESPONSIVE ΣΕΛΙΔΩΝ */
+@media (min-width: 900px) {
+  .stack-2 {
+    grid-template-columns: minmax(0, 1.5fr) minmax(260px, .8fr);
+  }
+}
+
+/* RESPONSIVE TABLES, ΩΣΤΕ ΝΑ ΜΗΝ ΒΓΑΙΝΟΥΝ ΑΠΟ ΤΟ ΠΛΑΙΣΙΟ ΤΗΣ ΚΥΡΙΑΣ ΣΕΛΙΔΑΣ */
+.stack,
+.stack > * {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.table-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Η ΓΡΑΜΜΑΤΟΣΕΙΡΑ ROBOTO MONO ΧΡΗΣΙΜΟΠΟΙΕΙΤΑΙ ΣΤΙΣ ΕΠΙΚΕΦΑΛΙΔΕΣ ΤΩΝ ΠΙΝΑΚΩΝ ΚΑΙ ΣΤΙΣ ΕΤΙΚΕΤΕΣ ΚΑΤΑΣΤΑΣΗΣ (BADGES) */
+/* ΑΝ ΔΕΝ ΦΟΡΤΩΘΕΙ, ΧΡΗΣΙΜΟΠΟΙΕΙΤΑΙ ΜΙΑ ΑΠΟ ΤΙΣ ΕΝΑΛΛΑΚΤΙΚΕΣ ΤΗΣ ΛΙΣΤΑΣ (CONSOLAS, COURIER NEW, MONOSPACE) */
+table.data th,
+.badge {
+  font-family: "Roboto Mono", Consolas, "Courier New", monospace;
+}
